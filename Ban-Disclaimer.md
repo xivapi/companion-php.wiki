@@ -56,25 +56,30 @@ To get back up, you must buy a new account, you only need ARR which is $10 on th
 ```
 Dear Customer: 
 
-This notice is to inform you that we have terminated the FINAL FANTASY XIV service account registered 
-to this e-mail for one or more violations of the FINAL FANTASY XIV User Agreement that occurred on [DATE]
-Specifically, you have violated following Section(s) of the FINAL FANTASY XIV User Agreement. 
+This notice is to inform you that we have terminated the FINAL FANTASY XIV 
+service account registered to this e-mail for one or more violations of 
+the FINAL FANTASY XIV User Agreement that occurred on [DATE] Specifically, 
+you have violated following Section(s) of the FINAL FANTASY XIV User Agreement. 
 
 ------------------
 FINAL FANTASY XIV User Agreement 
 2. LICENSE LIMITATIONS 
-2.1 Cheating and Botting. You may not create or use any unauthorized cheats, bots, automation software, 
-hacks, mods or any other unauthorized software or hardware designed to modify the Game and gameplay. 
-In addition, you may not take advantage of game system bugs and exploits during gameplay. 
-2.5 Data Mining. You may not intercept, mine or otherwise collect information from the 
-Game using unauthorized third party software. 
+2.1 Cheating and Botting. You may not create or use any unauthorized cheats, 
+bots, automation software, hacks, mods or any other unauthorized software 
+or hardware designed to modify the Game and gameplay. 
+In addition, you may not take advantage of game system bugs and 
+exploits during gameplay. 
+2.5 Data Mining. You may not intercept, mine or otherwise 
+collect information from the Game using unauthorized third party software. 
 
 SQUARE ENIX ACCOUNT TERMS OF USE 
 5. Prohibited Uses 
-v.Interfere with or disrupt the Website or Services or servers or networks connected to the 
-Website or Services, or disobey any requirements, procedures, policies or regulations of 
-networks connected to the Website or Services; 
-xiv.Use any robot, spider, other automatic device, or manual process to monitor or copy the 
-Website or Content without SQUARE ENIX's prior written permission;
+v.Interfere with or disrupt the Website or Services or servers or 
+networks connected to the Website or Services, or disobey any 
+requirements, procedures, policies or regulations of networks connected 
+to the Website or Services; 
+xiv.Use any robot, spider, other automatic device, or manual 
+process to monitor or copy the Website or Content without 
+SQUARE ENIX's prior written permission;
 ------------------
 ```

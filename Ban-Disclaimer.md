@@ -56,7 +56,9 @@ To get back up, you must buy a new account, you only need ARR which is $10 on th
 ```
 Dear Customer: 
 
-This notice is to inform you that we have terminated the FINAL FANTASY XIV service account registered to this e-mail for one or more violations of the FINAL FANTASY XIV User Agreement that occurred on [DATE]. Specifically, you have violated following Section(s) of the FINAL FANTASY XIV User Agreement. 
+This notice is to inform you that we have terminated the FINAL FANTASY XIV service account registered 
+to this e-mail for one or more violations of the FINAL FANTASY XIV User Agreement that occurred on [DATE]
+Specifically, you have violated following Section(s) of the FINAL FANTASY XIV User Agreement. 
 
 ------------------
 FINAL FANTASY XIV User Agreement 

@@ -5,8 +5,7 @@ This describes the process of manually getting a token, which involves:
 - The Login url is what the Companion App uses, it's secure and on SE's official servers
 - You can open the Login URL in your browser and use your normal SE Credentials.
 
-### Coding this:
-
+---
 
 ### Login - Manual
 

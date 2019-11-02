@@ -21,6 +21,7 @@ Firstly, it is important to understand a few facts:
 - The "Sight" API **does not talk directly** with the game servers, instead what it does is put a request into a queue, and then a service on Square-Enix's end will process this queue and get the data from the game. This means each request will respond almost instantly and you'll either get a 202 (not yet) or a 200 (here is your data).
 
 - **As of 4th June 2019**: (I will update this date if I learn more) SE do not have any auto-detection built in to detect illegitimate users. I have used many accounts, including my personal accounts and the bans have been inconsistent. 
+  - **As of 2nd November 2019**: This is still the case. Previously thought codes (210010) that resulted in a ban have been discovered to just mean "Unauthorised", which can also just mean your companion app is out of date. Many users are using this library for their own uses, with their own accounts with no risk. So long as you keep to a low usage amount, you'll be fine.
 
 ---
 

@@ -51,6 +51,7 @@ Yes. A ban for abusing the companion app is 100% irreversible. You will get 0 wa
 To get back up, you must buy a new account, you only need ARR which is $10 on the official SE Store. Cheaper than a sub... The free-trial you get with the purchase has Companion Access.
 
 - There is a 8/day character creation limit (this is a full 24 hours from the time you created your very last character). Note: June 4th 2018 - I am expiring 4/day limits... Maybe due to ShadowBringers expansion.
+- Note: There is a maximum of 10 purchases for FFXIV on the official SE store. So you're best off going to Amazon or buying from G2A or something...
 
 ### So, whats the email?
 
